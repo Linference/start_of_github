@@ -172,4 +172,4 @@ Issues 列表:
 
 ---
 
-> **👉 下一步：[用 GitHub Pages 免费部署网站 →](./github-pages.md)**
+> **👉 下一步：[用 GitHub Pages 免费部署网站 →](./06-GitHub-Pages部署.md)**

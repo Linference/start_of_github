@@ -150,4 +150,4 @@ git config --global user.email
 
 ---
 
-> **👉 下一步：[安装 Obsidian →](./install-obsidian.md)**
+> **👉 下一步：[安装 Obsidian →](./04-安装Obsidian.md)**

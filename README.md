@@ -12,7 +12,7 @@
 | **Git** | [git-scm.com](https://git-scm.com/downloads) | ⭐⭐⭐⭐⭐ |
 | **Obsidian** | [obsidian.md](https://obsidian.md/) | ⭐⭐⭐⭐ |
 
-> **👉 点这里看详细安装步骤：[00-快速安装篇](./00-quickstart/install-vscode.md)（里面也写了怎么装扩展来读 .md / ppt / word / pdf）**
+> **👉 点这里看详细安装步骤：[00-快速安装篇](./00-quickstart/01-安装VS-Code.md)（里面也写了怎么装扩展来读 .md / ppt / word / pdf）**
 
 ---
 
@@ -37,13 +37,13 @@
 
 ```
 第 1 站  →  00-quickstart/          装 VS Code + Git + Obsidian
-第 2 站  →  01-vscode/interface.md   认识 VS Code 界面
-第 3 站  →  02-github/github-overview.md  认识 GitHub 网页
-第 4 站  →  02-github/first-repo.md  创建第一个仓库
-第 5 站  →  02-github/clone-commit-push.md  学会提交代码
-第 6 站  →  01-vscode/git-in-vscode.md  在 VS Code 里操作 Git
-第 7 站  →  02-github/branch-and-pr.md  学会分支和 Pull Request
-第 8 站  →  03-opencode/opencode-setup.md  安装 OpenCode
+第 2 站  →  01-vscode/01-界面解剖.md   认识 VS Code 界面
+第 3 站  →  02-github/01-认识GitHub网站.md  认识 GitHub 网页
+第 4 站  →  02-github/02-创建第一个仓库.md  创建第一个仓库
+第 5 站  →  02-github/03-克隆提交推送.md  学会提交代码
+第 6 站  →  01-vscode/04-Git图形化操作.md  在 VS Code 里操作 Git
+第 7 站  →  02-github/04-分支和PR.md  学会分支和 Pull Request
+第 8 站  →  03-opencode/01-OpenCode安装.md  安装 OpenCode
 第 9 站  →  04-reasonix-deepseek/     装 Reasonix + 注册 DeepSeek API
 第10站  →  05-obsidian/              搭建个人知识库
 ```
@@ -66,54 +66,54 @@
 
 | 文件 | 内容 |
 |------|------|
-| [install-vscode.md](./00-quickstart/install-vscode.md) | VS Code 各平台安装（Windows/Mac/Linux） |
-| [vscode-extensions.md](./00-quickstart/vscode-extensions.md) | 必装扩展：读 .md / ppt / word / pdf |
-| [install-git.md](./00-quickstart/install-git.md) | Git 安装 + 首次配置 |
-| [install-obsidian.md](./00-quickstart/install-obsidian.md) | Obsidian 下载安装 |
+| [01-安装VS-Code.md](./00-quickstart/01-安装VS-Code.md) | VS Code 各平台安装（Windows/Mac/Linux） |
+| [02-VS-Code必装扩展.md](./00-quickstart/02-VS-Code必装扩展.md) | 必装扩展：读 .md / ppt / word / pdf |
+| [03-安装Git.md](./00-quickstart/03-安装Git.md) | Git 安装 + 首次配置 |
+| [04-安装Obsidian.md](./00-quickstart/04-安装Obsidian.md) | Obsidian 下载安装 |
 
 ### 🔧 01-vscode — VS Code 深度使用
 
 | 文件 | 内容 |
 |------|------|
-| [interface.md](./01-vscode/interface.md) | 界面解剖：每一块叫什么、干什么 |
-| [editing.md](./01-vscode/editing.md) | 编辑技巧：多光标、查找替换、折叠 |
-| [terminal.md](./01-vscode/terminal.md) | 内置终端使用 |
-| [git-in-vscode.md](./01-vscode/git-in-vscode.md) | 图形化操作 Git |
-| [shortcuts-cheatsheet.md](./01-vscode/shortcuts-cheatsheet.md) | 快捷键速查表 |
+| [01-界面解剖.md](./01-vscode/01-界面解剖.md) | 界面解剖：每一块叫什么、干什么 |
+| [02-编辑技巧.md](./01-vscode/02-编辑技巧.md) | 编辑技巧：多光标、查找替换、折叠 |
+| [03-内置终端.md](./01-vscode/03-内置终端.md) | 内置终端使用 |
+| [04-Git图形化操作.md](./01-vscode/04-Git图形化操作.md) | 图形化操作 Git |
+| [05-快捷键速查表.md](./01-vscode/05-快捷键速查表.md) | 快捷键速查表 |
 
 ### 🌐 02-github — GitHub 全流程
 
 | 文件 | 内容 |
 |------|------|
-| [github-overview.md](./02-github/github-overview.md) | GitHub 网页每个区域叫什么、干什么 |
-| [first-repo.md](./02-github/first-repo.md) | 创建第一个仓库 |
-| [clone-commit-push.md](./02-github/clone-commit-push.md) | 本地 ↔ GitHub 同步 |
-| [branch-and-pr.md](./02-github/branch-and-pr.md) | 分支 + Pull Request 协作 |
-| [issues-and-project.md](./02-github/issues-and-project.md) | Issues 任务管理 |
-| [github-pages.md](./02-github/github-pages.md) | 免费部署静态网站 |
+| [01-认识GitHub网站.md](./02-github/01-认识GitHub网站.md) | GitHub 网页每个区域叫什么、干什么 |
+| [02-创建第一个仓库.md](./02-github/02-创建第一个仓库.md) | 创建第一个仓库 |
+| [03-克隆提交推送.md](./02-github/03-克隆提交推送.md) | 本地 ↔ GitHub 同步 |
+| [04-分支和PR.md](./02-github/04-分支和PR.md) | 分支 + Pull Request 协作 |
+| [05-Issues任务管理.md](./02-github/05-Issues任务管理.md) | Issues 任务管理 |
+| [06-GitHub-Pages部署.md](./02-github/06-GitHub-Pages部署.md) | 免费部署静态网站 |
 
 ### 🤖 03-opencode — OpenCode
 
 | 文件 | 内容 |
 |------|------|
-| [opencode-setup.md](./03-opencode/opencode-setup.md) | 官网 + 终端安装 + 安装包链接 |
+| [01-OpenCode安装.md](./03-opencode/01-OpenCode安装.md) | 官网 + 终端安装 + 安装包链接 |
 
 ### 🧠 04-reasonix-deepseek — Reasonix + DeepSeek
 
 | 文件 | 内容 |
 |------|------|
-| [reasonix-intro.md](./04-reasonix-deepseek/reasonix-intro.md) | Reasonix 是什么 + GitHub 开源地址 |
-| [reasonix-install.md](./04-reasonix-deepseek/reasonix-install.md) | 哪个安装包、怎么装 |
-| [deepseek-api.md](./04-reasonix-deepseek/deepseek-api.md) | 注册、获取 API Key、使用 |
+| [01-Reasonix介绍.md](./04-reasonix-deepseek/01-Reasonix介绍.md) | Reasonix 是什么 + GitHub 开源地址 |
+| [02-安装Reasonix.md](./04-reasonix-deepseek/02-安装Reasonix.md) | 哪个安装包、怎么装 |
+| [03-注册DeepSeek-API.md](./04-reasonix-deepseek/03-注册DeepSeek-API.md) | 注册、获取 API Key、使用 |
 
 ### 📝 05-obsidian — Obsidian 个人知识体系
 
 | 文件 | 内容 |
 |------|------|
-| [obsidian-intro.md](./05-obsidian/obsidian-intro.md) | 下载 + 界面 + 基本操作 |
-| [obsidian-as-notes.md](./05-obsidian/obsidian-as-notes.md) | 个人笔记系统搭建 |
-| [obsidian-as-knowledgebase.md](./05-obsidian/obsidian-as-knowledgebase.md) | 知识库 / 第二大脑 |
-| [obsidian-as-skills.md](./05-obsidian/obsidian-as-skills.md) | Skills 储存点（Reasonix 联动） |
+| [01-Obsidian入门.md](./05-obsidian/01-Obsidian入门.md) | 下载 + 界面 + 基本操作 |
+| [02-个人笔记系统.md](./05-obsidian/02-个人笔记系统.md) | 个人笔记系统搭建 |
+| [03-知识库第二大脑.md](./05-obsidian/03-知识库第二大脑.md) | 知识库 / 第二大脑 |
+| [04-Skills储存点.md](./05-obsidian/04-Skills储存点.md) | Skills 储存点（Reasonix 联动） |
 
 ---
 
@@ -123,4 +123,4 @@
 
 ---
 
-> **下一步：[⚡ 快速安装 VS Code →](./00-quickstart/install-vscode.md)**
+> **下一步：[⚡ 快速安装 VS Code →](./00-quickstart/01-安装VS-Code.md)**

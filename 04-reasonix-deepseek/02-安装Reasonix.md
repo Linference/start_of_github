@@ -190,4 +190,4 @@ echo "解释这段代码" | reasonix run
 
 ---
 
-> **👉 下一步：[注册 DeepSeek API 获取 Key →](./deepseek-api.md)**
+> **👉 下一步：[注册 DeepSeek API 获取 Key →](./03-注册DeepSeek-API.md)**

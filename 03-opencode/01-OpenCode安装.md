@@ -193,4 +193,4 @@ OpenCode 内置了这些工具，AI 可以自己调用：
 
 ---
 
-> **👉 下一步：[认识 Reasonix →](../04-reasonix-deepseek/reasonix-intro.md)**
+> **👉 下一步：[认识 Reasonix →](../04-reasonix-deepseek/01-Reasonix介绍.md)**

@@ -13,7 +13,7 @@
 | **社区插件市场** | 在 Obsidian 设置里直接访问 |
 | **中文论坛** | [https://forum-zh.obsidian.md](https://forum-zh.obsidian.md) |
 
-（安装步骤在 [快速安装 Obsidian 篇](../00-quickstart/install-obsidian.md) 已经讲过，这里不再重复。）
+（安装步骤在 [快速安装 Obsidian 篇](../00-quickstart/04-安装Obsidian.md) 已经讲过，这里不再重复。）
 
 ---
 
@@ -173,4 +173,4 @@ Obsidian 的社区插件生态非常丰富。先装这两个：
 
 ---
 
-> **👉 下一步：[用 Obsidian 搭建个人笔记系统 →](./obsidian-as-notes.md)**
+> **👉 下一步：[用 Obsidian 搭建个人笔记系统 →](./02-个人笔记系统.md)**

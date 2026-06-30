@@ -172,6 +172,6 @@ reasonix run "你的任务描述"
 
 ---
 
-> **👉 下一步：[Obsidian 个人知识体系 →](../05-obsidian/obsidian-intro.md)**
+> **👉 下一步：[Obsidian 个人知识体系 →](../05-obsidian/01-Obsidian入门.md)**
 
 > 📌 AI 工具链篇到此结束。现在你已经会装 OpenCode、Reasonix，也注册好了 DeepSeek API！

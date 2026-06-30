@@ -103,6 +103,6 @@ flatpak install flathub md.obsidian.Obsidian
 
 ---
 
-> **👉 下一步：[认识 VS Code 界面 →](../01-vscode/interface.md)**
+> **👉 下一步：[认识 VS Code 界面 →](../01-vscode/01-界面解剖.md)**
 
 > 📌 快速安装篇到此结束。现在你已经装好了 VS Code、Git、Obsidian，可以开始学习使用了！

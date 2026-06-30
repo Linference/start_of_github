@@ -103,4 +103,4 @@ Reasonix 不是通用的 AI 助手，它**专门为 DeepSeek 的 API 调优**：
 
 ---
 
-> **👉 下一步：[安装 Reasonix →](./reasonix-install.md)**
+> **👉 下一步：[安装 Reasonix →](./02-安装Reasonix.md)**

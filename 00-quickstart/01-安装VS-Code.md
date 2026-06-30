@@ -101,4 +101,4 @@ code --version
 
 ---
 
-> **👉 下一步：[安装 VS Code 必装扩展 →](./vscode-extensions.md)**
+> **👉 下一步：[安装 VS Code 必装扩展 →](./02-VS-Code必装扩展.md)**

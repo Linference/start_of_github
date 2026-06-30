@@ -91,10 +91,10 @@ title: Start of GitHub 教程
 
 ## 📖 目录
 
-- [快速安装 VS Code](./00-quickstart/install-vscode)
-- [安装 Git](./00-quickstart/install-git)
-- [认识 GitHub 网站](./02-github/github-overview)
-- [创建第一个仓库](./02-github/first-repo)
+- [快速安装 VS Code](./00-quickstart/01-安装VS-Code)
+- [安装 Git](./00-quickstart/03-安装Git)
+- [认识 GitHub 网站](./02-github/01-认识GitHub网站)
+- [创建第一个仓库](./02-github/02-创建第一个仓库)
 ```
 
 > ⚠️ 链接里不要写 `.md` 后缀，因为 Jekyll 会把 `.md` 转成 `.html`。
@@ -119,6 +119,6 @@ title: Start of GitHub 教程
 
 ---
 
-> **👉 下一步：[安装 OpenCode →](../03-opencode/opencode-setup.md)**
+> **👉 下一步：[安装 OpenCode →](../03-opencode/01-OpenCode安装.md)**
 
 > 📌 GitHub 篇到此结束。你已经会 clone、commit、push、branch、PR、Issues、Pages 了！
